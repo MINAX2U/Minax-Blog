@@ -1,7 +1,7 @@
 ---
 title: "Dual booting Windows and Arch time zone problem "
 description: "Dealing with dual booting problem"
-thumbnail: "/images/posts/4865addb-ca1a-42c1-ae75-5b627303bf84.png"
+thumbnail: "/images/posts/be6db54f-ff5d-4377-8ff7-f304155811e2.png"
 date: "2025-06-27"
 tags: ["Linux","Life"]
 ---
