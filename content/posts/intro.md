@@ -1,7 +1,7 @@
 ---
 title: "Who am I?"
 description: "The introduction post of my blog."
-thumbnail: "/images/posts/fe372272-f287-4593-abb3-ff9f9d8f2e0d.jpeg"
+thumbnail: "/images/posts/1120bd6d-066e-4f40-8dde-7df5de0a231b.jpeg"
 date: "2025-06-19"
 tags: ["Intro"]
 ---
